@@ -21,3 +21,6 @@
 ```
 一週間の #AndroidDev 開発関連ニュースをお届けする #AndroidDagashi、第{COUNT}回を公開しました！ #Androidjp {URL}
 ```
+
+https://androiddagashi.github.io/tweetcomposer/
+これで文字数カウントしながらサマリ作れる
