@@ -13,10 +13,11 @@
 
 ### 3. 週末にマイルストーンから適当にサマリを作成、マイルストーンの本文に貼る
   - ツイートでも使うから文字数注意
-  - テンプレートにあてながら作ったりしてる
+  - https://androiddagashi.github.io/tweetcomposer/ 使いましょう
 
 ### 4. 日曜の20時までにマイルストーンをクローズする
-  - 毎正時にビルドジョブが走る。クローズ済みのマイルストーンがビルド対象
+  - 偶数時の0分にビルドジョブが走る。クローズ済みのマイルストーンがビルド対象
+  - クローズすると次週用のマイルストーンが自動で作成される
 
 ## ツイートテンプレート
 
@@ -26,6 +27,18 @@
 
 https://androiddagashi.github.io/tweetcomposer/
 これで文字数カウントしながらサマリ作れる
+
+## 何かあったとき
+
+### マイルストーンクローズし忘れた
+
+- 思い出したタイミングでクローズしたらよいです。次の定期ビルドでデプロイされます
+- [ワークフローを手動実行してもよいです](https://github.com/AndroidDagashi/androiddagashi.github.io/actions/workflows/update_api.yml)
+
+## リリース済みのissueに間違いを見つけた
+
+- 修正して定期ビルドを待ちましょう
+- [ワークフローを手動実行してもよいです](https://github.com/AndroidDagashi/androiddagashi.github.io/actions/workflows/update_api.yml)
 
 ## 参考
 - [AndroidDagashiを支える技術](https://www.yslibrary.net/2020/06/05/tech-stack-of-androiddagashi/)
