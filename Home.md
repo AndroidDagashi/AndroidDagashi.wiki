@@ -26,3 +26,6 @@
 
 https://androiddagashi.github.io/tweetcomposer/
 これで文字数カウントしながらサマリ作れる
+
+## 参考
+- [AndroidDagashiを支える技術](https://www.yslibrary.net/2020/06/05/tech-stack-of-androiddagashi/)
