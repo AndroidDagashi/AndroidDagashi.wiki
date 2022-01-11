@@ -19,15 +19,6 @@
   - 偶数時の0分にビルドジョブが走る。クローズ済みのマイルストーンがビルド対象
   - クローズすると次週用のマイルストーンが自動で作成される
 
-## ツイートテンプレート
-
-```
-一週間の #AndroidDev 開発関連ニュースをお届けする #AndroidDagashi、第{COUNT}回を公開しました！ #Androidjp {URL}
-```
-
-https://androiddagashi.github.io/tweetcomposer/
-これで文字数カウントしながらサマリ作れる
-
 ## 何かあったとき
 
 ### マイルストーンクローズし忘れた
@@ -39,6 +30,15 @@ https://androiddagashi.github.io/tweetcomposer/
 
 - 修正して定期ビルドを待ちましょう
 - [ワークフローを手動実行してもよいです](https://github.com/AndroidDagashi/androiddagashi.github.io/actions/workflows/update_api.yml)
+
+## ツイートテンプレート
+
+```
+一週間の #AndroidDev 開発関連ニュースをお届けする #AndroidDagashi、第{COUNT}回を公開しました！ #Androidjp {URL}
+```
+
+https://androiddagashi.github.io/tweetcomposer/
+これで文字数カウントしながらサマリ作れる
 
 ## 参考
 - [AndroidDagashiを支える技術](https://www.yslibrary.net/2020/06/05/tech-stack-of-androiddagashi/)
