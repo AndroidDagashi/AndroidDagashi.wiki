@@ -10,6 +10,11 @@
   - 該当するラベルがあったらつける(新規追加も可)
   - 他に簡単な解説や意見があれば◎
   - 削除する際は close & マイルストーンとの紐付けも解除する
+  - bookmarklet
+
+```javascript
+javascript:var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.createTemplateTagFirstArg=function(a){return a.raw=a};$jscomp.createTemplateTagFirstArgWithRaw=function(a,b){a.raw=b;return a};(function(a){var b=encodeURIComponent(a.document.title),c=encodeURIComponent(a.location.href);a.location="https://github.com/AndroidDagashi/AndroidDagashi/issues/new?title="+b+"&body="+c})(window);
+```
 
 ### 3. 週末にマイルストーンから適当にサマリを作成、マイルストーンの本文に貼る
   - ツイートでも使うから文字数注意
