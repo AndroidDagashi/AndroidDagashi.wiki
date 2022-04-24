@@ -13,7 +13,7 @@
   - bookmarklet
 
 ```javascript
-javascript:var $jscomp=$jscomp||{};$jscomp.scope={};$jscomp.createTemplateTagFirstArg=function(a){return a.raw=a};$jscomp.createTemplateTagFirstArgWithRaw=function(a,b){a.raw=b;return a};(function(a){var b=encodeURIComponent(a.document.title),c=encodeURIComponent(a.location.href);a.location="https://github.com/AndroidDagashi/AndroidDagashi/issues/new?title="+b+"&body="+c})(window);
+javascript:(function(o){var n=encodeURIComponent(o.document.title),t=encodeURIComponent(o.location.href);o.location="https://github.com/AndroidDagashi/AndroidDagashi/issues/new?title="+n+"&body="+t})(window)
 ```
 
 ### 3. 週末にマイルストーンから適当にサマリを作成、マイルストーンの本文に貼る
